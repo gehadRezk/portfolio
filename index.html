@@ -1,0 +1,563 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Gehad Rezk | Frontend Developer</title>
+  <meta name="description" content="Frontend Developer specialized in React, TypeScript, and modern web technologies." />
+  <link rel="stylesheet" href="style.css" />
+  <script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
+</head>
+<body>
+  <!-- Navbar -->
+  <header class="nav">
+    <div class="nav__inner">
+      <a class="nav__brand" href="#home">GR</a>
+      <nav class="nav__links">
+        <a href="#home" class="active">Home</a>
+        <a href="#about">About</a>
+        <a href="#skills">Skills</a>
+        <a href="#projects">Projects</a>
+        <a href="#contact">Contact</a>
+      </nav>
+      <button class="nav__toggle" aria-label="Toggle navigation menu">
+        <span class="nav__bar"></span>
+        <span class="nav__bar"></span>
+        <span class="nav__bar"></span>
+      </button>
+    </div>
+    <div class="nav__mobile">
+      <a href="#home">Home</a>
+      <a href="#about">About</a>
+      <a href="#skills">Skills</a>
+      <a href="#projects">Projects</a>
+      <a href="#contact">Contact</a>
+    </div>
+  </header>
+
+  <main>
+    <!-- Hero Section -->
+    <section class="hero" id="home">
+      <div class="hero__content">
+        <div class="hero__badge">
+          <span class="tag tag--accent">Available for work</span>
+        </div>
+        <h1 class="hero__title text-hero">Gehad Rezk</h1>
+        <h2 class="hero__subtitle text-h2">Front-End Engineer / WordPress Developer</h2>
+        <p class="hero__description text-body">
+        I'm a passionate Front-End Engineer with a strong background in WordPress development. I specialize in creating responsive, user-friendly, and visually appealing websites that deliver exceptional user experiences.
+        </p>
+        <div class="hero__actions">
+          <a href="#projects" class="btn btn--primary">View Projects</a>
+          <a href="#contact" class="btn btn--secondary">Get In Touch</a>
+          <a href="/gehad_rezk_cv.pdf" download class="btn btn--ghost">Download CV</a>
+        </div>
+      </div>
+     
+      <div class="hero__visual">
+        <div class="hero__gradient"></div>
+        <div class="hero__particles">
+          <div class="particle particle-1"></div>
+          <div class="particle particle-2"></div>
+          <div class="particle particle-3"></div>
+          <div class="particle particle-4"></div>
+          <div class="particle particle-5"></div>
+          <div class="particle particle-6"></div>
+        </div>
+      </div>
+       <div class="hero__video">
+        <video autoplay muted loop playsinline>
+          <source src="hero-video.mp4" type="video/mp4">
+        </video>
+      </div>
+    </section>
+
+   <!-- About Section -->
+<section id="about" class="section fade-in">
+  <div class="container">
+    <h2 class="section__title">About Me</h2>
+    <p class="section__subtitle">
+      Senior WordPress & Front-End Engineer crafting scalable, high-performance digital experiences.
+    </p>
+
+    <div class="about__grid">
+      
+      <div class="about__card">
+        <h3>Professional Overview</h3>
+        <p>
+          I'm a Senior WordPress & Front-End Developer with 5+ years of experience building modern websites, e-commerce platforms, and scalable web applications. I specialize in custom WordPress development and advanced front-end engineering, transforming ideas into fast, responsive, and user-focused digital products.
+        </p>
+        <p>
+          With experience delivering 50+ web projects, I focus on writing clean code, creating intuitive interfaces, and building reliable solutions that help businesses grow online.
+        </p>
+      </div>
+
+      <div class="about__card">
+        <h3>Technical Expertise</h3>
+        <ul class="about__list">
+          <li><strong>WordPress Development:</strong> Custom themes, plugins, Elementor, Gutenberg, WooCommerce.</li>
+          <li><strong>Front-End Engineering:</strong> HTML5, CSS3, Bootstrap, JavaScript (ES6+), React.js.</li>
+          <li><strong>Backend Development:</strong> PHP, MySQL, API integrations.</li>
+          <li><strong>Performance & Optimization:</strong> Responsive design, page speed optimization, SEO-friendly development.</li>
+        </ul>
+      </div>
+
+      <div class="about__card full-width">
+        <h3>What I Build</h3>
+        <p>
+          I design and develop modern digital solutions that combine performance, usability, and clean architecture. My focus is on building scalable websites and applications that deliver real business value.
+        </p>
+
+        <div class="ai__tools_grid">
+          <div class="ai__tool_item">
+            <strong>Custom WordPress Solutions:</strong> Tailored websites and plugins designed for flexibility and scalability.
+          </div>
+          <div class="ai__tool_item">
+            <strong>Modern UI Engineering:</strong> Clean, responsive interfaces that provide excellent user experience.
+          </div>
+          <div class="ai__tool_item">
+            <strong>E-Commerce Development:</strong> Powerful WooCommerce stores optimized for performance and conversion.
+          </div>
+        </div>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+    <!-- Skills Section -->
+<section id="skills" class="section fade-in">
+  <div class="container">
+    <h2 class="section__title">Technical Expertise</h2>
+    <p class="section__subtitle">
+      A curated set of technologies and tools I use to build modern WordPress platforms, responsive user interfaces, and high-performance web experiences.
+    </p>
+
+    <div class="skills__grid" id="skills-container">
+      <div class="skill__card">
+        <h3>Front-End</h3>
+        <ul class="skill__list">
+          <li>HTML5</li>
+          <li>CSS3</li>
+          <li>JavaScript (ES6+)</li>
+          <li>React.js</li>
+          <li>Bootstrap</li>
+        </ul>
+      </div>
+
+      <div class="skill__card">
+        <h3>WordPress</h3>
+        <ul class="skill__list">
+          <li>Custom Themes</li>
+          <li>Custom Plugins</li>
+          <li>Elementor</li>
+          <li>Gutenberg</li>
+          <li>WooCommerce</li>
+        </ul>
+      </div>
+
+      <div class="skill__card">
+        <h3>Back-End</h3>
+        <ul class="skill__list">
+          <li>PHP</li>
+          <li>MySQL</li>
+          <li>REST APIs</li>
+          <li>API Integration</li>
+          <li>SQL</li>
+        </ul>
+      </div>
+
+      <div class="skill__card">
+        <h3>Tools & Workflow</h3>
+        <ul class="skill__list">
+          <li>Git & GitHub</li>
+          <li>VS Code</li>
+          <li>Figma</li>
+          <li>Responsive Design</li>
+          <li>Performance Optimization</li>
+        </ul>
+      </div>
+    </div>
+  </div>
+</section>
+
+    <!-- Projects Section -->
+    <section id="projects" class="section fade-in">
+      <div class="container">
+        <h2 class="section__title">Featured Projects</h2>
+        <p class="section__subtitle">A selection of my best work in web development and UI engineering.</p>
+        <div class="projects__grid" id="projects-container">
+            <div class="project__card">
+  <div class="project__image">
+    <img src="images/mqr.png" alt="MQR Corporate Website" />
+    <div class="project__badge is-company">Company</div>
+  </div>
+
+  <div class="project__body">
+    <h3 class="project__title">MQR Corporate Website</h3>
+
+    <p class="project__desc">
+      A modern corporate web platform developed to showcase company services, projects, and organizational information through a clean and professional interface. The website focuses on responsive design, structured content presentation, and optimized performance across all devices.
+    </p>
+
+    <ul class="project__features">
+      <li>✓ Professional corporate website layout</li>
+      <li>✓ Custom WordPress theme development</li>
+      <li>✓ Fully responsive design for all screen sizes</li>
+      <li>✓ Performance optimization and fast loading</li>
+      <li>✓ SEO-friendly page structure</li>
+    </ul>
+
+    <div class="project__stack">
+      <span class="project__tag">WordPress</span>
+      <span class="project__tag">PHP</span>
+      <span class="project__tag">JavaScript</span>
+      <span class="project__tag">HTML5</span>
+      <span class="project__tag">CSS3</span>
+    </div>
+
+    <div class="project__actions">
+      <a href="https://demo2.rh.net.sa/em2/mqr/" target="_blank" class="btn btn--primary">
+        View Live
+      </a>
+    </div>
+  </div>
+</div>
+
+
+<div class="project__card">
+  <div class="project__image">
+    <img src="https://demo2.rh.net.sa/em7/VitaCare/wp-content/themes/vitacare/screenshot.png" alt="VitaCare Healthcare Platform Website" />
+    <div class="project__badge is-company">Company</div>
+  </div>
+
+  <div class="project__body">
+    <h3 class="project__title">VitaCare Healthcare Platform</h3>
+
+    <p class="project__desc">
+      A modern healthcare platform website developed to present digital solutions for pharmacies and healthcare organizations. The platform focuses on improving pharmacy operations, procurement processes, and business performance through technology-driven tools and services.
+    </p>
+
+    <ul class="project__features">
+      <li>✓ Healthcare platform website for pharmacy services</li>
+      <li>✓ Structured service presentation and product sections</li>
+      <li>✓ Responsive design optimized for all devices</li>
+      <li>✓ Performance-optimized pages and assets</li>
+      <li>✓ SEO-friendly architecture for healthcare solutions</li>
+    </ul>
+
+    <div class="project__stack">
+      <span class="project__tag">WordPress</span>
+      <span class="project__tag">PHP</span>
+      <span class="project__tag">JavaScript</span>
+      <span class="project__tag">HTML5</span>
+      <span class="project__tag">CSS3</span>
+    </div>
+
+    <div class="project__actions">
+      <a href="https://demo2.rh.net.sa/em7/VitaCare/" target="_blank" class="btn btn--primary">
+        View Live
+      </a>
+    </div>
+  </div>
+</div>
+
+<div class="project__card">
+  <div class="project__image">
+    <img src="https://demo2.rh.net.sa/em2/visionIntelligence/wp-content/themes/VINT/screenshot.png" alt="Vision Intelligence Website" />
+    <div class="project__badge is-company">Company</div>
+  </div>
+
+  <div class="project__body">
+    <h3 class="project__title">Vision Intelligence Platform</h3>
+
+    <p class="project__desc">
+      A modern corporate website developed to showcase technology solutions including business intelligence, artificial intelligence, and digital transformation services through a clean and professional web interface.
+    </p>
+
+    <ul class="project__features">
+      <li>✓ Modern responsive corporate website design</li>
+      <li>✓ Structured presentation for technology services</li>
+      <li>✓ Mobile-friendly responsive layout</li>
+      <li>✓ Performance-optimized pages and assets</li>
+      <li>✓ SEO-friendly architecture for service pages</li>
+    </ul>
+
+    <div class="project__stack">
+      <span class="project__tag">WordPress</span>
+      <span class="project__tag">PHP</span>
+      <span class="project__tag">JavaScript</span>
+      <span class="project__tag">HTML5</span>
+      <span class="project__tag">CSS3</span>
+    </div>
+
+    <div class="project__actions">
+      <a href="https://demo2.rh.net.sa/em2/visionIntelligence/" target="_blank" class="btn btn--primary">
+        View Live
+      </a>
+    </div>
+  </div>
+</div>
+
+         <div class="project__card">
+  <div class="project__image">
+    <img src="https://demo2.rh.net.sa/em2/aDawliah/wp-content/themes/aDawliah/screenshot.png" alt="Al Dawliah Business Platform" />
+    <div class="project__badge is-company">Company</div>
+  </div>
+
+  <div class="project__body">
+    <h3 class="project__title">Al Dawliah Business Platform</h3>
+
+    <p class="project__desc">
+      A modern corporate web platform developed to present services, projects, and company information with a clean and professional interface. The platform focuses on performance, responsive layouts, and a user-friendly content structure.
+    </p>
+
+    <ul class="project__features">
+      <li>✓ Responsive corporate website design</li>
+      <li>✓ Dynamic content management with WordPress</li>
+      <li>✓ Optimized page performance and loading speed</li>
+      <li>✓ Mobile-first responsive layout</li>
+      <li>✓ SEO-friendly structure</li>
+    </ul>
+
+    <div class="project__stack">
+      <span class="project__tag">WordPress</span>
+      <span class="project__tag">PHP</span>
+      <span class="project__tag">JavaScript</span>
+      <span class="project__tag">HTML5</span>
+      <span class="project__tag">CSS3</span>
+    </div>
+
+    <div class="project__actions">
+      <a href="https://demo2.rh.net.sa/em2/aDawliah/" target="_blank" class="btn btn--primary">
+        View Live
+      </a>
+    </div>
+  </div>
+</div>
+          
+          <div class="project__card">
+  <div class="project__image">
+    <img src="https://demo2.rh.net.sa/em2/alFahd/wp-content/themes/fahd/screenshot.png" alt="Al Fahd Corporate Website" />
+    <div class="project__badge is-company">Company</div>
+  </div>
+
+  <div class="project__body">
+    <h3 class="project__title">Al Fahd Corporate Website</h3>
+
+    <p class="project__desc">
+      A professional corporate website designed to showcase company services, projects, and business information with a clean modern interface. The platform emphasizes responsive design, optimized performance, and a structured user experience across all devices.
+    </p>
+
+    <ul class="project__features">
+      <li>✓ Modern responsive corporate interface</li>
+      <li>✓ Custom WordPress theme implementation</li>
+      <li>✓ Optimized layout for mobile and tablet devices</li>
+      <li>✓ Fast-loading pages with performance optimization</li>
+      <li>✓ SEO-friendly structure and content management</li>
+    </ul>
+
+    <div class="project__stack">
+      <span class="project__tag">WordPress</span>
+      <span class="project__tag">PHP</span>
+      <span class="project__tag">JavaScript</span>
+      <span class="project__tag">HTML5</span>
+      <span class="project__tag">CSS3</span>
+    </div>
+
+    <div class="project__actions">
+      <a href="https://demo2.rh.net.sa/em2/alFahd/" target="_blank" class="btn btn--primary">
+        View Live
+      </a>
+    </div>
+  </div>
+</div>
+          
+         <div class="project__card">
+  <div class="project__image">
+    <img src="https://demo2.rh.net.sa/em2/aljazirah/wp-content/themes/falcon/screenshot.png" alt="Al Jazirah Corporate Website" />
+    <div class="project__badge is-company">Company</div>
+  </div>
+
+  <div class="project__body">
+    <h3 class="project__title">Al Jazirah Corporate Platform</h3>
+
+    <p class="project__desc">
+      A modern corporate website developed to present company services, projects, and business information through a clean and structured interface. The platform focuses on responsive design, optimized performance, and a seamless browsing experience across all devices.
+    </p>
+
+    <ul class="project__features">
+      <li>✓ Professional corporate website architecture</li>
+      <li>✓ Custom WordPress theme development</li>
+      <li>✓ Fully responsive layout across devices</li>
+      <li>✓ Optimized performance and fast page loading</li>
+      <li>✓ SEO-friendly content structure</li>
+    </ul>
+
+    <div class="project__stack">
+      <span class="project__tag">WordPress</span>
+      <span class="project__tag">PHP</span>
+      <span class="project__tag">JavaScript</span>
+      <span class="project__tag">HTML5</span>
+      <span class="project__tag">CSS3</span>
+    </div>
+
+    <div class="project__actions">
+      <a href="https://demo2.rh.net.sa/em2/aljazirah/" target="_blank" class="btn btn--primary">
+        View Live
+      </a>
+    </div>
+  </div>
+</div>
+
+<div class="project__card">
+  <div class="project__image">
+    <img src="https://demo2.rh.net.sa/em2/alrusifa/wp-content/themes/Rowaad/screenshot.png" alt="Al Rusifa Corporate Website" />
+    <div class="project__badge is-company">Company</div>
+  </div>
+
+  <div class="project__body">
+    <h3 class="project__title">Al Rusifa Corporate Website</h3>
+
+    <p class="project__desc">
+      A modern corporate platform designed to present company services, projects, and business information through a clean and structured digital experience. The website focuses on responsive design, fast performance, and intuitive navigation across devices.
+    </p>
+
+    <ul class="project__features">
+      <li>✓ Modern responsive corporate website design</li>
+      <li>✓ Custom WordPress theme development</li>
+      <li>✓ Optimized performance and page speed</li>
+      <li>✓ Mobile-first responsive layout</li>
+      <li>✓ SEO-friendly content architecture</li>
+    </ul>
+
+    <div class="project__stack">
+      <span class="project__tag">WordPress</span>
+      <span class="project__tag">PHP</span>
+      <span class="project__tag">JavaScript</span>
+      <span class="project__tag">HTML5</span>
+      <span class="project__tag">CSS3</span>
+    </div>
+
+    <div class="project__actions">
+      <a href="https://demo2.rh.net.sa/em2/alrusifa/" target="_blank" class="btn btn--primary">
+        View Live
+      </a>
+    </div>
+  </div>
+</div>
+
+
+<div class="project__card">
+  <div class="project__image">
+    <img src="https://demo2.rh.net.sa/em2/khiwater/wp-content/themes/khiwater/screenshot.png" alt="KhiWater Platform Website" />
+    <div class="project__badge is-company">Company</div>
+  </div>
+
+  <div class="project__body">
+    <h3 class="project__title">KhiWater Platform</h3>
+
+    <p class="project__desc">
+      A modern platform website designed to present the KhiWater mobile application, which connects bottled water vendors with customers and streamlines the ordering and delivery process through a simple and user-friendly digital experience.
+    </p>
+
+    <ul class="project__features">
+      <li>✓ Product landing page for a mobile application</li>
+      <li>✓ Vendor and customer platform presentation</li>
+      <li>✓ Responsive UI for desktop and mobile devices</li>
+      <li>✓ Structured service and feature sections</li>
+      <li>✓ Performance-optimized layout and assets</li>
+    </ul>
+
+    <div class="project__stack">
+      <span class="project__tag">WordPress</span>
+      <span class="project__tag">PHP</span>
+      <span class="project__tag">JavaScript</span>
+      <span class="project__tag">HTML5</span>
+      <span class="project__tag">CSS3</span>
+    </div>
+
+    <div class="project__actions">
+      <a href="https://demo2.rh.net.sa/em2/khiwater/" target="_blank" class="btn btn--primary">
+        View Live
+      </a>
+    </div>
+  </div>
+</div>
+
+<div class="project__card">
+  <div class="project__image">
+    <img src="images/GFSP.png" alt="GFSP Security Company Website" />
+    <div class="project__badge is-company">Company</div>
+  </div>
+
+  <div class="project__body">
+    <h3 class="project__title">GFSP Security & Protection Platform</h3>
+
+    <p class="project__desc">
+      A corporate website developed for Gulf Falcons Security & Protection (GFSP), a company providing professional security services and security systems for organizations and facilities. The platform presents services, projects, and company information through a modern and responsive interface.
+    </p>
+
+    <ul class="project__features">
+      <li>✓ Corporate platform for security services</li>
+      <li>✓ Structured presentation for security systems and solutions</li>
+      <li>✓ Responsive layout optimized for all devices</li>
+      <li>✓ Performance-optimized pages and navigation</li>
+      <li>✓ SEO-friendly architecture for service pages</li>
+    </ul>
+
+    <div class="project__stack">
+      <span class="project__tag">WordPress</span>
+      <span class="project__tag">PHP</span>
+      <span class="project__tag">JavaScript</span>
+      <span class="project__tag">HTML5</span>
+      <span class="project__tag">CSS3</span>
+    </div>
+
+    <div class="project__actions">
+      <a href="https://demo2.rh.net.sa/em2/GFSP/" target="_blank" class="btn btn--primary">
+        View Live
+      </a>
+    </div>
+  </div>
+</div>
+
+        </div>
+      </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contact" class="section fade-in">
+      <div class="container">
+        <h2 class="section__title">Get In Touch</h2>
+        <div class="contact__grid">
+          <div class="contact__card">
+            <h3>Contact Information</h3>
+            <div class="contact__links">
+              <a href="mailto:gehadrezk94@gmail.com" class="contact__link">Email Me</a>
+              <a href="www.linkedin.com/in/gehad-rezk-247685103" target="_blank" class="contact__link">LinkedIn</a>
+            </div>
+          </div>
+          <div class="contact__card">
+            <form>
+              <label class="contact__label">Name<input type="text" class="contact__input" required /></label>
+              <label class="contact__label">Email<input type="email" class="contact__input" required /></label>
+              <label class="contact__label">Message<textarea class="contact__textarea" rows="4" required></textarea></label>
+              <button type="submit" class="btn btn--primary" style="margin-top: 10px;">Send Message</button>
+            </form>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="container footer__inner">
+      <a href="#home" class="footer__top">Back to top</a>
+      <p>&copy; 2024 Gehad Rezk. All rights reserved.</p>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
